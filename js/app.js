@@ -467,6 +467,7 @@
     $('#btnExport').addEventListener('click', menuDo(exportPlan));
     $('#btnImport').addEventListener('click', menuDo(() => $('#fileImport').click()));
     $('#btnReset').addEventListener('click', menuDo(resetPlan));
+    $('#btnClear').addEventListener('click', menuDo(clearSemesters));
     $('#fileImport').addEventListener('change', e => { if (e.target.files[0]) importPlan(e.target.files[0]); e.target.value = ''; });
     $('#cfYes').addEventListener('click', () => settleConfirm(true)); $('#cfNo').addEventListener('click', () => settleConfirm(false));
     $('#dlgConfirm').addEventListener('close', () => { if (cfResolve) { const r = cfResolve; cfResolve = null; r(false); } });
