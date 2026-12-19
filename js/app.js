@@ -382,8 +382,8 @@
     rd.readAsText(file);
   }
   async function resetPlan() {
-    const ok = await confirmDlg('Reset planner?', '<p>Every course goes back to the plan in your spreadsheet (semesters 1-7 filled, 8-12 empty) and extra electives/COD picks are removed. You can still press Undo afterwards.</p>', 'Reset');
-    if (ok) { ui.armed = null; commit(E.normalize(idx, db.defaultPlan, SEMS), 'Planner reset to your spreadsheet plan.'); }
+    const ok = await confirmDlg('Reset planner?', '<p>Every course goes back to the starting plan (only CSE110 placed). You can still press Undo afterwards.</p>', 'Reset');
+    if (ok) { ui.armed = null; commit(E.normalize(idx, db.defaultPlan, SEMS), 'Planner reset.'); }
   }
 
   /* ------------------------------------------------------------------ theme (dark by default) */
