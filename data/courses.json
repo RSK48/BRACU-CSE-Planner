@@ -1,0 +1,3329 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "generated": "2026-12-19",
+  "programCredits": 136,
+  "semesterCount": 12,
+  "sources": {
+   "cse-dept": {
+    "label": "BRACU CSE Dept - course list (HP = hard, SP = soft prerequisite)",
+    "url": "https://cse.bracu.ac.bd/course/list"
+   },
+   "cse-program": {
+    "label": "BRACU CSE programme page",
+    "url": "https://www.bracu.ac.bd/avilable-program/bachelor-science-computer-science-engineering-cse"
+   },
+   "eee-program": {
+    "label": "BRACU EEE programme page",
+    "url": "https://www.bracu.ac.bd/avilable-program/bachelor-science-electrical-and-electronic-engineering-eee"
+   },
+   "gened": {
+    "label": "BRACU School of General Education - Streams and Courses",
+    "url": "https://www.bracu.ac.bd/academics/schools-and-departments/school-general-education/streams-and-courses"
+   },
+   "eng-degree": {
+    "label": "BRACU BSRM School of Engineering - Degree Requirements (EEE, v3)",
+    "url": "https://engineering.bracu.ac.bd/degree-requirements-details/1"
+   },
+   "bba": {
+    "label": "BRACU course curriculum (students enrolling 2021 onwards)",
+    "url": "https://www.bracu.ac.bd/course-curriculum-students-enrolling-2021-and-onwards"
+   },
+   "sheet": {
+    "label": "Your spreadsheet (BracU_Course_selector.xlsx)",
+    "url": null
+   }
+  },
+  "notes": [
+   "Prerequisite source: the CSE department's course list (cse.bracu.ac.bd/course/list) is the most current official source and is used as 'Official'. The older programme page and your spreadsheet differ for several courses; each difference is flagged on that course.",
+   "'HP' on the department list is read as a hard prerequisite (blocks selection). 'SP' is read as a soft prerequisite and shown as advice only. The pages checked do not define SP, so this reading is an assumption.",
+   "No corequisites are documented on any official page checked. The planner supports a 'corequisites' field per course (same or earlier semester) but every list is currently empty. Nothing was invented.",
+   "Programme electives come from the elective list on the CSE programme page, plus four courses seen on the department list (CSE440, CSE446, CSE481, CSE482) whose elective status is inferred and flagged.",
+   "COD (course outside department) pool = GenEd Streams 2-5 from the School of General Education page, minus courses already in other columns, plus codes suggested on the EEE page. CSE-coded courses are excluded because a COD cannot be a CSE course. Eligibility for CSE students is inferred and should be confirmed with your advisor.",
+   "EEE-coded courses (EEE2xx-4xx) are not included: no official page checked states that CSE students may count them, and almost all require EEE-only prerequisites. Add them to courses.json if your advisor approves.",
+   "The BSRM School of Engineering degree-requirements page (EEE, version 3) was used for official titles, descriptions and prerequisites of Math, Physics, English, Statistics and several GenEd courses. Most other GenEd/COD courses have no description there. BNG103 is published in a legacy Bangla font, so its entry is a short summary. ENG103 (Stream 1) exists but is not in your sheet, so it is not added.",
+   "Credits: every course listed on the official pages is 3 credits. CSE400 = 4 and ENG091 = 0 come from your spreadsheet. The CSE programme total is 136 credits (official)."
+  ],
+  "prerequisiteModes": {
+   "official": "Official (BRACU CSE dept list)",
+   "sheet": "My spreadsheet"
+  }
+ },
+ "categories": {
+  "core": {
+   "label": "Program core",
+   "short": "Core",
+   "color": "#D9EAD3",
+   "sheetColumn": "G",
+   "inCourseSection": true
+  },
+  "pe": {
+   "label": "Programme elective",
+   "short": "Elective",
+   "color": "#D9D2E9",
+   "sheetColumn": "I",
+   "inCourseSection": false
+  },
+  "math": {
+   "label": "Math",
+   "short": "Math",
+   "color": "#C9DAF8",
+   "sheetColumn": "K",
+   "inCourseSection": true
+  },
+  "cod": {
+   "label": "COD",
+   "short": "COD",
+   "color": "#D0E0E3",
+   "sheetColumn": "L",
+   "inCourseSection": false
+  },
+  "tarc": {
+   "label": "TARC",
+   "short": "TARC",
+   "color": "#FFF2CC",
+   "sheetColumn": "M",
+   "inCourseSection": true
+  },
+  "physics": {
+   "label": "Physics",
+   "short": "Phys",
+   "color": "#EAD1DC",
+   "sheetColumn": "N",
+   "inCourseSection": true
+  },
+  "english": {
+   "label": "English",
+   "short": "Eng",
+   "color": "#E6B8AF",
+   "sheetColumn": "O",
+   "inCourseSection": true
+  },
+  "sta": {
+   "label": "STA",
+   "short": "STA",
+   "color": "#EFEFEF",
+   "sheetColumn": "P",
+   "inCourseSection": true
+  },
+  "fydp": {
+   "label": "FYDP",
+   "short": "FYDP",
+   "color": "#F4CCCC",
+   "sheetColumn": "Q",
+   "inCourseSection": true
+  }
+ },
+ "courses": [
+  {
+   "id": "CSE110",
+   "code": "CSE110",
+   "title": "Programming Language I",
+   "credits": 3,
+   "category": "core",
+   "topics": "Foundations of computation, problem analysis, algorithms and flowcharts; data representation, writing and debugging programs including file handling; recursion, iteration and basic algorithm design. Weekly 3-hour lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE111",
+   "code": "CSE111",
+   "title": "Programming Language II",
+   "credits": 3,
+   "category": "core",
+   "topics": "Data structures, formal specification of syntax, language-theory basics, structured programming and a survey of high-level language features; students design and write applications. Weekly 3-hour lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE110"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE110"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE220",
+   "code": "CSE220",
+   "title": "Data Structures",
+   "credits": 3,
+   "category": "core",
+   "topics": "Arrays, lists, stacks, queues, trees, graphs, hashing, sorting and searching, recursion and backtracking, memory management, and performance analysis of these structures. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111",
+      "CSE230"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE111",
+      "CSE230"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The older CSE programme page lists only CSE111 as the prerequisite. The CSE department course list and your spreadsheet both list CSE111 + CSE230."
+    }
+   ]
+  },
+  {
+   "id": "CSE221",
+   "code": "CSE221",
+   "title": "Algorithms",
+   "credits": 3,
+   "category": "core",
+   "topics": "Algorithm analysis and design paradigms (divide and conquer, greedy, dynamic programming, backtracking), graph algorithms, shortest paths, network flow, heaps and hashing, lower bounds, NP-hard and NP-complete problems. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE220"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE220"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE230",
+   "code": "CSE230",
+   "title": "Discrete Mathematics",
+   "credits": 3,
+   "category": "core",
+   "topics": "Sets, number theory, graph theory, trees, Boolean algebra, relations and functions, algebraic systems, generating functions, induction, discrete probability, propositional and predicate logic.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE250",
+   "code": "CSE250",
+   "title": "Circuits and Electronics",
+   "credits": 3,
+   "category": "core",
+   "topics": "DC voltage, current, resistance and power; circuit laws and network analysis; magnetic circuits; AC circuits with RMS values, phasors and RLC combinations. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [
+      "PHY112"
+     ],
+     "listed": true,
+     "source": "cse-dept",
+     "note": "The CSE programme page words this as 'PHY 112 or appropriate experience in electronic circuits'."
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list shows PHY112 as a SOFT prerequisite (SP); the programme page says 'PHY 112 or appropriate experience'. Your spreadsheet lists no prerequisite. The planner treats PHY112 as advisory, not blocking."
+    }
+   ]
+  },
+  {
+   "id": "CSE251",
+   "code": "CSE251",
+   "title": "Electronic Devices and Circuits",
+   "credits": 3,
+   "category": "core",
+   "topics": "Semiconductors, diodes and rectifiers, BJT and FET operation and biasing, small-signal amplifiers, op-amps, feedback and oscillators, SCR/TRIAC/DIAC/UJT, IC fabrication overview. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE250"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE250"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE260",
+   "code": "CSE260",
+   "title": "Digital Logic Design",
+   "credits": 3,
+   "category": "core",
+   "topics": "Boolean algebra, logic gates, combinational circuits (decoders, encoders, multiplexers), flip-flops, counters, registers, adders, sequential circuit design, simple computer architecture. Weekly 3-hour lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE320",
+   "code": "CSE320",
+   "title": "Data Communications",
+   "credits": 3,
+   "category": "core",
+   "topics": "Communication methods, modulation, noise and error control, encoding, multiplexing, error detection, transmission protocols, layered systems, LANs and WANs. Optional weekly lab for CCNA.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE321",
+   "code": "CSE321",
+   "title": "Operating Systems",
+   "credits": 3,
+   "category": "core",
+   "topics": "Processes and concurrency, mutual exclusion, semaphores, deadlocks, scheduling, memory management and paging, file systems, security, device drivers, case studies. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221",
+      "CSE340"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE221"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list requires CSE221 + CSE340. The programme page and your spreadsheet list only CSE221. In the default plan from your sheet, CSE321 sits in Semester 7 while CSE340 is not yet placed, so it is flagged."
+    }
+   ]
+  },
+  {
+   "id": "CSE330",
+   "code": "CSE330",
+   "title": "Numerical Methods",
+   "credits": 3,
+   "category": "core",
+   "topics": "Floating-point arithmetic, root finding, Gauss elimination, interpolation, least squares, numerical differentiation and integration, numerical solution of differential equations.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT216"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "MAT216"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list and your spreadsheet say MAT216. The older programme page says MAT120 (and the EEE page's own CSE330 entry says CSE161, CSE162, MAT120)."
+    }
+   ]
+  },
+  {
+   "id": "CSE331",
+   "code": "CSE331",
+   "title": "Automata and Computability",
+   "credits": 3,
+   "category": "core",
+   "topics": "Finite automata and regular languages, pushdown automata and context-free languages, Turing machines, Church's thesis, undecidability, reducibility, the halting problem, time complexity and NP-completeness.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE221"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE340",
+   "code": "CSE340",
+   "title": "Computer Architecture",
+   "credits": 3,
+   "category": "core",
+   "topics": "Computer design: storage, addressing, parallelism, information representation, instruction and data access, hardwired and microprogrammed control units, memory organisation, RISC and CISC machines.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE260"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE260"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE341",
+   "code": "CSE341",
+   "title": "Microprocessors",
+   "credits": 3,
+   "category": "core",
+   "topics": "Microprocessor types, architecture and instruction sets, I/O and interrupts, DMA, interface ICs, microprocessor-based system design. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [
+      "CSE340"
+     ],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE260"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list shows CSE340 as a SOFT prerequisite and no hard prerequisite. The programme page and your spreadsheet both list CSE260."
+    }
+   ]
+  },
+  {
+   "id": "CSE350",
+   "code": "CSE350",
+   "title": "Digital Electronics and Pulse Techniques",
+   "credits": 3,
+   "category": "core",
+   "topics": "Logic families (TTL, ECL, CMOS), propagation delay, flip-flop and counter circuits, memory, A/D and D/A converters, nonlinear op-amp uses, wave shaping, multivibrators, timing and sweep circuits. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE251"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE251"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The older programme page lists CSE251 and CSE260. The CSE department list and your spreadsheet list CSE251 only."
+    }
+   ]
+  },
+  {
+   "id": "CSE360",
+   "code": "CSE360",
+   "title": "Computer Interfacing",
+   "credits": 3,
+   "category": "core",
+   "topics": "Interface components and characteristics, microprocessor I/O, optical displays and sensors, high-power interface devices, transducers, stepper motors, peripherals. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE341"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE341"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "The programme page lists this course under both Program Core and the elective list. It is kept in Core here, matching your spreadsheet."
+    }
+   ],
+   "alsoListedAs": [
+    "pe"
+   ]
+  },
+  {
+   "id": "CSE370",
+   "code": "CSE370",
+   "title": "Database Systems",
+   "credits": 3,
+   "category": "core",
+   "topics": "File organisation, database models and design, relational DBMS, SQL and query languages, database administration, integrity and security. Weekly lab with SQL assignments.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE221"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE420",
+   "code": "CSE420",
+   "title": "Compiler Design",
+   "credits": 3,
+   "category": "core",
+   "topics": "Lexical scanners, context-free languages and pushdown automata, recursive-descent and bottom-up parsing, attributed grammars, symbol tables, run-time memory, code generation and optimisation. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE321",
+      "CSE331",
+      "CSE340"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE340",
+      "CSE321",
+      "CSE331"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The older programme page lists 'CSE221 and CSE331 or permission of the instructor'. The CSE department list and your spreadsheet list CSE321, CSE331, CSE340."
+    }
+   ]
+  },
+  {
+   "id": "CSE421",
+   "code": "CSE421",
+   "title": "Computer Networks",
+   "credits": 3,
+   "category": "core",
+   "topics": "Transport and session layers, TCP/IP, congestion control, wireless and mobile networks, data link layer, framing and media access, distributed systems, network security. Lab; weekly if pursuing CCNA.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [
+      "CSE320"
+     ],
+     "listed": true,
+     "source": "cse-dept",
+     "note": "The CSE programme page says: 'Prerequisite: CSE 320 for CCNA certification'."
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list shows CSE320 as a SOFT prerequisite; the programme page requires it only for CCNA certification. Your spreadsheet lists none. Treated as advisory."
+    }
+   ]
+  },
+  {
+   "id": "CSE422",
+   "code": "CSE422",
+   "title": "Artificial Intelligence",
+   "credits": 3,
+   "category": "core",
+   "topics": "Knowledge representation, search and control, constraint propagation, inference and learning, game playing, expert systems, natural-language processing, heuristic versus algorithmic programming. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE221"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE423",
+   "code": "CSE423",
+   "title": "Computer Graphics",
+   "credits": 3,
+   "category": "core",
+   "topics": "Graphical data processing, display architecture, 2D and 3D viewing, clipping and transformations, hidden-line algorithms, raster graphics, interactive design. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221",
+      "CSE330",
+      "MAT216"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "MAT216"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list requires CSE221 + CSE330 + MAT216. Your spreadsheet lists MAT216 only; the older programme page says MAT215."
+    }
+   ]
+  },
+  {
+   "id": "CSE460",
+   "code": "CSE460",
+   "title": "VLSI Design",
+   "credits": 3,
+   "category": "core",
+   "topics": "VLSI design and analysis, noise, fan-in/fan-out circuits, clocking, data-path and control design, simulation, parallel architectures, layout partitioning, placement and routing, reliability. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE260"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE260"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list and your spreadsheet say CSE260; the older programme page says CSE350."
+    },
+    {
+     "type": "info",
+     "text": "Listed under both Program Core and electives on the programme page; kept in Core here, matching your spreadsheet."
+    }
+   ],
+   "alsoListedAs": [
+    "pe"
+   ]
+  },
+  {
+   "id": "CSE461",
+   "code": "CSE461",
+   "title": "Introduction to Robotics",
+   "credits": 3,
+   "category": "core",
+   "topics": "Design with MSI/LSI components, memory subsystems, ALU and control-unit design, microprocessor-based designs, bus standards, special-purpose controllers, digital control. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE260",
+      "CSE341",
+      "CSE360"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE260"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list requires CSE260 + CSE341 + CSE360. Your spreadsheet and the programme page list CSE260 only."
+    },
+    {
+     "type": "info",
+     "text": "Listed under both Program Core and electives on the programme page; kept in Core here."
+    }
+   ],
+   "alsoListedAs": [
+    "pe"
+   ]
+  },
+  {
+   "id": "CSE470",
+   "code": "CSE470",
+   "title": "Software Engineering",
+   "credits": 3,
+   "category": "core",
+   "topics": "Requirements definition, modular and structured design, specifications, verification, documentation, maintenance, support tools, project organisation, quality assurance and management.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE370"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE370"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "Your spreadsheet lists CSE470 twice: in Program core (G26) and in Programme elective (I3). The planner holds one copy, kept in Core. The programme page also lists it under both."
+    },
+    {
+     "type": "conflict",
+     "text": "The older programme page states no prerequisite; the CSE department list and your spreadsheet say CSE370."
+    }
+   ],
+   "alsoListedAs": [
+    "pe"
+   ]
+  },
+  {
+   "id": "CSE471",
+   "code": "CSE471",
+   "title": "Systems Analysis and Design",
+   "credits": 3,
+   "category": "core",
+   "topics": "Systems analysis and design tools such as data-flow and E-R diagrams; student projects analysing and designing a system. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE470"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": [
+      "CSE370"
+     ]
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The CSE department list says CSE470. Your spreadsheet says CSE370; the older programme page states none."
+    },
+    {
+     "type": "info",
+     "text": "Listed under both Program Core and electives on the programme page; kept in Core here."
+    }
+   ],
+   "alsoListedAs": [
+    "pe"
+   ]
+  },
+  {
+   "id": "MAT110",
+   "code": "MAT110",
+   "title": "Mathematics I",
+   "credits": 3,
+   "category": "math",
+   "topics": "Differential calculus: limits, continuity, differentiability, successive differentiation, Rolle's, Mean Value, Taylor and Maclaurin theorems, L'Hopital's rule, partial differentiation, maxima and minima, curvature. Coordinate geometry: change of axes, pairs of straight lines, circles, ellipse and hyperbola, tangents, diameters, asymptotes.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "officialTitle": "Mathematics I: Differential Calculus and Co-ordinate Geometry"
+  },
+  {
+   "id": "MAT120",
+   "code": "MAT120",
+   "title": "Mathematics II",
+   "credits": 3,
+   "category": "math",
+   "topics": "Integral calculus: integration techniques, definite and improper integrals, Beta and Gamma functions, areas, arc lengths, volumes of revolution, trapezoidal and Simpson's rules. Ordinary differential equations: first-order methods, linear equations of second and higher order, applications.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT110"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The EEE programme page lists MAT110 as the prerequisite. Your spreadsheet lists none."
+    }
+   ],
+   "officialTitle": "Mathematics II: Integral Calculus and Differential Equations"
+  },
+  {
+   "id": "MAT215",
+   "code": "MAT215",
+   "title": "Mathematics III",
+   "credits": 3,
+   "category": "math",
+   "topics": "Complex variables (Cauchy-Riemann equations, Cauchy's theorem and integral formula, Taylor and Laurent series, residues, contour integration, conformal mapping) and Laplace transforms (inverse transforms, unit step, solving differential equations).",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT120"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The EEE programme page lists MAT120 as the prerequisite. Your spreadsheet lists none."
+    }
+   ],
+   "officialTitle": "Mathematics III: Complex Variables and Laplace Transformations"
+  },
+  {
+   "id": "MAT216",
+   "code": "MAT216",
+   "title": "Mathematics IV",
+   "credits": 3,
+   "category": "math",
+   "topics": "Linear algebra (matrices, rank and nullity, linear systems, vector spaces), vector calculus (gradient, divergence, curl, Gauss, Stokes and Green theorems) and Fourier analysis (series, integral, transforms, boundary-value problems).",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT120"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The EEE programme page lists MAT120 as the prerequisite. Your spreadsheet lists none."
+    }
+   ],
+   "officialTitle": "Mathematics IV: Linear Algebra and Fourier Analysis"
+  },
+  {
+   "id": "BNG103",
+   "code": "BNG103",
+   "title": "Bangla Language & Literature",
+   "credits": 3,
+   "category": "tarc",
+   "topics": "Bangla language and literature (poetry, short stories, essays), correct usage and the language-movement/1971 context. The official description is published in a legacy Bangla font, so this is a short summary.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "officialTitle": "Bangla Language and Literature"
+  },
+  {
+   "id": "HUM103",
+   "code": "HUM103",
+   "title": "Ethics and Culture",
+   "credits": 3,
+   "category": "tarc",
+   "topics": "Ethics: major ethical theories and traditions (virtue, egoism, consequentialism, deontology), moral dilemmas, applying ideas to everyday and contemporary issues.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "EMB101",
+   "code": "EMB101*",
+   "title": "Bangladesh Studies",
+   "credits": 3,
+   "category": "tarc",
+   "topics": "Historical and cultural roots of Bangladesh: the British and Pakistan periods, resistance movements, the War of Independence and the constitutional principles that followed.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "The asterisk on EMB101* is preserved from your spreadsheet. The official pages list 'EMB 101 / DEV 101 - Emergence of Bangladesh / Bangladesh Studies'; your spreadsheet's title 'Bangladesh Studies' is kept."
+    }
+   ],
+   "officialTitle": "Emergence of Bangladesh (EMB101) / Bangladesh Studies (DEV101)"
+  },
+  {
+   "id": "PHY111",
+   "code": "PHY111",
+   "title": "Principles of Physics I",
+   "credits": 3,
+   "category": "physics",
+   "topics": "Newtonian mechanics and calorimetry: vectors, motion in 2D/3D, force and motion, work and energy, momentum, rotation and torque, equilibrium, gravitation, fluids, oscillations. 3-hour weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "officialTitle": "Principles of Physics I (with Laboratory)"
+  },
+  {
+   "id": "PHY112",
+   "code": "PHY112",
+   "title": "Principles of Physics II",
+   "credits": 3,
+   "category": "physics",
+   "topics": "Electricity and magnetism: Coulomb and Gauss laws, potential, capacitors, circuits, magnetic fields, induction, Maxwell's equations; relativity, quantum theory, atomic and nuclear physics, solid state, lasers. 3-hour weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "PHY111"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The EEE programme page lists PHY111 as the prerequisite. Your spreadsheet lists none."
+    }
+   ],
+   "officialTitle": "Principles of Physics II (with Laboratory)"
+  },
+  {
+   "id": "ENG091",
+   "code": "ENG091",
+   "title": "Foundation Course in English",
+   "credits": 0,
+   "category": "english",
+   "topics": "Non-credit foundation course. No description is published on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "sheet"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Present in your spreadsheet (Semester 1) but not in any pool column, and not on the official pages checked. Credits are set to 0 because your sheet's credit formulas do not count it; BRACU describes foundation courses as non-credit depending on admission-test results. Please verify."
+    }
+   ]
+  },
+  {
+   "id": "ENG101",
+   "code": "ENG101",
+   "title": "English Fundamentals",
+   "credits": 3,
+   "category": "english",
+   "topics": "All four English skills for academic and professional needs: reading, argumentative and response essays, presentations, debate and speaking practice.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "ENG102",
+   "code": "ENG102",
+   "title": "English Composition",
+   "credits": 3,
+   "category": "english",
+   "topics": "Expository writing: personal/subjective and analytical/persuasive essays; builds analytical and critical-thinking skills.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "ENG101"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The EEE programme page lists ENG101 as the prerequisite. Your spreadsheet lists none."
+    },
+    {
+     "type": "info",
+     "text": "The newer Engineering degree-requirements page shows no prerequisite for ENG102; the older EEE programme page lists ENG101. The older entry is kept."
+    }
+   ],
+   "officialTitle": "English Composition (listed as 'Composition I' on the GenEd page)"
+  },
+  {
+   "id": "STA201",
+   "code": "STA201",
+   "title": "Elements of Statistics",
+   "credits": 3,
+   "category": "sta",
+   "topics": "Descriptive statistics and data representation, central tendency and dispersion, correlation and regression, probability and Bayes' theorem, random variables, discrete and continuous distributions, hypothesis testing (z and t tests).",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "eng-degree"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "officialTitle": "Elements of Statistics & Probability"
+  },
+  {
+   "id": "CSE400",
+   "code": "CSE400",
+   "title": "Final Year Design Project",
+   "credits": 4,
+   "category": "fydp",
+   "topics": "No description or prerequisite is published for CSE400 on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-dept"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "The CSE department list shows CSE400 with no prerequisite, and the programme pages do not state its credit count. 4 credits is taken from your spreadsheet's credit formula (Q28). Any minimum-credit requirement is not published on the pages checked: verify with your advisor."
+    }
+   ]
+  },
+  {
+   "id": "CSE101",
+   "code": "CSE101",
+   "title": "Introduction to Computer Science",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Listed as an elective on the programme page, but no description or prerequisite is given. The GenEd page lists it in Stream 2 (Math and Natural Sciences)."
+    }
+   ]
+  },
+  {
+   "id": "CSE310",
+   "code": "CSE310",
+   "title": "Object-Oriented Programming",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Classes, instances, inheritance, polymorphism and abstraction; object-oriented analysis and design; OO databases and persistence (Java typically). Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE342",
+   "code": "CSE342",
+   "title": "Computer Systems Engineering",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE371",
+   "code": "CSE371",
+   "title": "Management Information Systems",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE390",
+   "code": "CSE390",
+   "title": "Technical Communication",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE391",
+   "code": "CSE391",
+   "title": "Programming for the Internet",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Client/server structures and web programming: JavaScript, JSP, ASP, DOM, HTML, CSS, XML, CGI, TCP/IP and the .NET platform. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE220"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE392",
+   "code": "CSE392",
+   "title": "Signals and Systems",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE410",
+   "code": "CSE410",
+   "title": "Advance Programming In UNIX",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE419",
+   "code": "CSE419",
+   "title": "Programming Languages and Competitive Programming",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Functional, imperative and logic language principles; meta-circular interpreters, semantics, type systems, OO programming, modules, multiprocessing; case studies.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111",
+      "CSE331"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program",
+     "note": "Official wording: 'CSE 111, and CSE 331 or permission of the instructor'. The planner requires CSE331; ask the instructor if you want to use permission instead."
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE424",
+   "code": "CSE424",
+   "title": "Pattern Recognition",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Features, classification and learning; statistical, structural and hybrid methods; syntactic approach and parsing; applications to speech, remote sensing and biomedicine. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT215"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE425",
+   "code": "CSE425",
+   "title": "Neural Networks",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Neural network architectures and learning algorithms: associative memories, fuzzy control, unsupervised and supervised learning, competitive and Hebbian networks, Kohonen maps, simulated annealing, adaptive resonance.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE426",
+   "code": "CSE426",
+   "title": "Advanced Algorithms",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Graph theory topics: paths, cycles, trees, connectivity, Euler and Hamiltonian cycles, Chinese Postman and Traveling Salesman problems, colouring, planar and perfect graphs.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE427",
+   "code": "CSE427",
+   "title": "Machine Learning",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Supervised, unsupervised and reinforcement learning, neural-network based learning, genetic algorithms and programming, computational learning theory.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [
+      "CSE422"
+     ],
+     "listed": true,
+     "source": "cse-dept"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "CSE422 is a SOFT prerequisite on the CSE department list; the programme page states no prerequisite."
+    }
+   ]
+  },
+  {
+   "id": "CSE428",
+   "code": "CSE428",
+   "title": "Image Processing",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Digital image fundamentals, transforms (FFT, DCT, KLT, wavelets), enhancement and restoration, compression and standards (JPEG, MPEG, H.261, H.263).",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE429",
+   "code": "CSE429",
+   "title": "Basic Multimedia Theory",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Multimedia compression standards; OS, database, networking and security issues in multimedia; applications such as conferencing, video on demand and VoIP.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE430",
+   "code": "CSE430",
+   "title": "Digital Signal Processing",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Filtering, frequency response, sampling, Z-transform, DFT/FFT, windowing, correlation and convolution, FIR/IIR filter design, MATLAB. Weekly lab.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111",
+      "MAT120"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE431",
+   "code": "CSE431",
+   "title": "Natural Language Processing",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Syntax, semantics and pragmatics/discourse; knowledge-based and statistical NLP methods; text and speech applications.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111",
+      "CSE422"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program",
+     "note": "Official wording: 'CSE 111, and CSE 422 or consent of the instructor'. The planner requires CSE422."
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE432",
+   "code": "CSE432",
+   "title": "Speech Recognition and Synthesis",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Speech recognition, understanding and synthesis: noisy-channel model, HMMs, A* and Viterbi decoding, N-gram language models, unit-selection synthesis, phonetics.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE111"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE462",
+   "code": "CSE462",
+   "title": "Fault-Tolerant Systems",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Fault detection and location, test generation for combinational and sequential circuits, diagnostic simulation, test-pattern generation, self-checking circuits, burst-error correction, triple modular redundancy.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "Titled 'Fault-Tolerant Systems' in the list and 'Fault Tolerance System' in the detail section of the programme page."
+    }
+   ]
+  },
+  {
+   "id": "CSE472",
+   "code": "CSE472",
+   "title": "Human-Computer Interface",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Interface quality and evaluation, interface design, dialogue tools, user-centred design and task analysis, implementation, I/O devices, groupware and multimedia interfaces.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE221"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE473",
+   "code": "CSE473",
+   "title": "Financial Engineering & Technology",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Integrating business and technical considerations in information systems: IS planning and development, management and strategic IS, disaster planning and recovery, industry examples.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE474",
+   "code": "CSE474",
+   "title": "Simulation and Modeling",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Simulation methods, model building, random-number generation, statistical analysis of results, validation, simulation of continuous systems, simulation packages. Lab on alternate weeks.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT215"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE490_WAN",
+   "code": "CSE490 WAN",
+   "title": "WAN Routing and Technologies (Special Topics)",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Advanced IP addressing (VLSM, NAT, PAT, DHCP), routing protocols (RIP v2, OSPF, EIGRP), switching, VLANs, STP, VTP, WAN technologies, optical networking intro. Weekly lab for CCNA.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "CSE320",
+      "CSE421"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "The programme page lists two different courses numbered CSE490 (this one and 'Special Topics'). They are kept as separate entries with internal IDs."
+    }
+   ]
+  },
+  {
+   "id": "CSE490_ST",
+   "code": "CSE490 ST",
+   "title": "Special Topics",
+   "credits": 3,
+   "category": "pe",
+   "topics": "A current area of interest in CSE; syllabus approved by the department chair before the term. Prerequisite: permission of the instructor.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program",
+     "note": "Official wording: 'Permission of instructor'. No course prerequisite; the planner treats it as unrestricted."
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "The programme page lists two different courses numbered CSE490. Kept as separate entries with internal IDs."
+    }
+   ]
+  },
+  {
+   "id": "CSE491",
+   "code": "CSE491",
+   "title": "Independent Study",
+   "credits": 3,
+   "category": "pe",
+   "topics": "Independent advanced study, research under a faculty supervisor, or an industry internship; needs an approved proposal and ends with a report or presentation.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "cse-program",
+     "note": "Official wording: 'Permission of instructor'. No course prerequisite; the planner treats it as unrestricted."
+    }
+   },
+   "corequisites": [],
+   "flags": []
+  },
+  {
+   "id": "CSE440",
+   "code": "CSE440",
+   "title": "Natural Language Processing II",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-dept"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Appears on the CSE department course list but not on the programme page's elective list. Included as a programme elective because it is an undergraduate-level (400) CSE course; its elective status is NOT confirmed by an official page."
+    }
+   ]
+  },
+  {
+   "id": "CSE446",
+   "code": "CSE446",
+   "title": "Blockchain and Cryptocurrencies",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "cse-dept"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Appears on the CSE department course list but not on the programme page's elective list. Elective status is inferred from its 400 level and is NOT confirmed by an official page."
+    }
+   ]
+  },
+  {
+   "id": "CSE481",
+   "code": "CSE481",
+   "title": "Quantum Computing I",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "MAT216"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "cse-dept"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Appears on the CSE department course list but not on the programme page's elective list. Elective status is inferred from its 400 level and is NOT confirmed by an official page."
+    }
+   ]
+  },
+  {
+   "id": "CSE482",
+   "code": "CSE482",
+   "title": "Quantum Computing II",
+   "credits": 3,
+   "category": "pe",
+   "topics": "No description is published on the pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [
+      "CSE481"
+     ],
+     "listed": true,
+     "source": "cse-dept"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Appears on the CSE department course list but not on the programme page's elective list. Elective status is inferred from its 400 level and is NOT confirmed by an official page."
+    }
+   ]
+  },
+  {
+   "id": "BUS102",
+   "code": "BUS102",
+   "title": "Business - Basics, Ethics and Environment",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": true,
+     "source": "bba"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "BUS201",
+   "code": "BUS201",
+   "title": "Business and Human Communication",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [
+      "ENG101",
+      "ENG102"
+     ],
+     "soft": [],
+     "listed": true,
+     "source": "bba"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "conflict",
+     "text": "The BRACU BBA curriculum page lists ENG101 + ENG102 as prerequisites. Your spreadsheet lists none."
+    }
+   ],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ENG110",
+   "code": "ENG110",
+   "title": "English for Life",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "CST301",
+   "code": "CST301",
+   "title": "For the Love of Food",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST306",
+   "code": "CST306",
+   "title": "Ethical Leadership",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST310",
+   "code": "CST310",
+   "title": "Social Cohesion and Peace Building",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    },
+    "sheet": {
+     "hard": []
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "BIO101",
+   "code": "BIO101",
+   "title": "Introduction to Biology",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "CHE101",
+   "code": "CHE101",
+   "title": "Introduction to Chemistry",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "ENV103",
+   "code": "ENV103",
+   "title": "Elements of Environmental Science",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "MAT101",
+   "code": "MAT101",
+   "title": "Fundamentals of Mathematics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "PHY101",
+   "code": "PHY101",
+   "title": "Introduction to Physics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "STA101",
+   "code": "STA101",
+   "title": "Introduction to Statistics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "GSC110",
+   "code": "GSC110",
+   "title": "Space, Time & Infinity",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 2: Math & Natural Sciences"
+  },
+  {
+   "id": "ENG113",
+   "code": "ENG113",
+   "title": "Introduction to English Poetry",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "ENG114",
+   "code": "ENG114",
+   "title": "Introduction to English Drama",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "ENG115",
+   "code": "ENG115",
+   "title": "Introduction English Prose",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "ENG333",
+   "code": "ENG333",
+   "title": "Globalization and the Media",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HST102",
+   "code": "HST102",
+   "title": "The Modern World",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HST103",
+   "code": "HST103",
+   "title": "History of Bangladesh",
+   "credits": 3,
+   "category": "cod",
+   "topics": "Political history behind Bangladesh: the 1905 and 1947 partitions, the 1952 Language Movement, the Pakistan period, the 1971 war, and democracy, authoritarianism and militarism after independence.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eng-degree"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HST104",
+   "code": "HST104",
+   "title": "Global History Lab - A History of World since 1300",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM101",
+   "code": "HUM101",
+   "title": "World Civilization & Culture",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM102",
+   "code": "HUM102",
+   "title": "Introduction to Philosophy",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM104",
+   "code": "HUM104",
+   "title": "Religions of the World",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM110",
+   "code": "HUM110",
+   "title": "World Cinema",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM201",
+   "code": "HUM201",
+   "title": "Eastern Philosophies",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM207",
+   "code": "HUM207",
+   "title": "Narratives of Truth and Lies",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM210",
+   "code": "HUM210",
+   "title": "Streaming Media Cultures",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "HUM301",
+   "code": "HUM301",
+   "title": "In the Archives",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 3: Arts & Humanities"
+  },
+  {
+   "id": "ANT101",
+   "code": "ANT101",
+   "title": "Introduction to Anthropology",
+   "credits": 3,
+   "category": "cod",
+   "topics": "Introduction to anthropology: ideas and methods from the late 19th century to today, culture, kinship, religion, political and economic institutions, power and inequality.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eng-degree"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ANT342",
+   "code": "ANT342",
+   "title": "Body and Society",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ANT351",
+   "code": "ANT351",
+   "title": "Gender & Development",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "BUS333",
+   "code": "BUS333",
+   "title": "Social Entrepreneurship Practicum",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "BUS335",
+   "code": "BUS335",
+   "title": "Sustainable Development and Social Enterprise",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "DEV104",
+   "code": "DEV104",
+   "title": "Foundations of International Development",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "DEV201",
+   "code": "DEV201",
+   "title": "Health, Culture and Development",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ECO101",
+   "code": "ECO101",
+   "title": "Introduction to Microeconomics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ECO102",
+   "code": "ECO102",
+   "title": "Introduction to Macroeconomics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "ECO105",
+   "code": "ECO105",
+   "title": "Introduction to Economics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL101",
+   "code": "POL101",
+   "title": "Introduction to Political Science",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL102",
+   "code": "POL102",
+   "title": "Comparative Governance",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL103",
+   "code": "POL103",
+   "title": "International Relations and Global Politics",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL201",
+   "code": "POL201",
+   "title": "Introduction to Civic Engagement",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL202",
+   "code": "POL202",
+   "title": "Foundations in Public Policy",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL203",
+   "code": "POL203",
+   "title": "Political Theory",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "POL210",
+   "code": "POL210",
+   "title": "Youth and Global Movement",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "PSY101",
+   "code": "PSY101",
+   "title": "Introduction to Psychology",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "PSY102",
+   "code": "PSY102",
+   "title": "Understanding the Human Minds",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "SOC101",
+   "code": "SOC101",
+   "title": "Introduction to Sociology",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "SOC201",
+   "code": "SOC201",
+   "title": "Social Inequality",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "info",
+     "text": "Listed on the GenEd page as 'SOC201/ANT202'."
+    }
+   ],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "BU201",
+   "code": "BU201",
+   "title": "Community Engagement and Action",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "The GenEd page prints this code as 'BU201'. It may be a typo for another prefix; verify before registering."
+    }
+   ],
+   "group": "GenEd Stream 4: Social Sciences"
+  },
+  {
+   "id": "CST201",
+   "code": "CST201",
+   "title": "Luxury and Oppression in a Globalized World (of Perfumes)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST204",
+   "code": "CST204",
+   "title": "Communication for Social Change",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST302",
+   "code": "CST302",
+   "title": "The Pursuit of Wellbeing",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST303",
+   "code": "CST303",
+   "title": "Law for Life, Peace and Justice",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST304",
+   "code": "CST304",
+   "title": "Documentary Film: Theory and Practice",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST305",
+   "code": "CST305",
+   "title": "Borders and Beyond: Past and Future",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST307",
+   "code": "CST307",
+   "title": "Art, Community and the Future",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST308",
+   "code": "CST308",
+   "title": "Social Dimensions of Faith and Development",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST309",
+   "code": "CST309",
+   "title": "Global Citizenship",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST314",
+   "code": "CST314",
+   "title": "Visual Storytelling: Understanding Society through Documentary Film",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "CST333",
+   "code": "CST333",
+   "title": "Personal Finance for Sustainable Economic Wellbeing",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "BUS334",
+   "code": "BUS334",
+   "title": "Social Intrapreneurship Practicum - Leading Change",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "gened"
+    }
+   },
+   "corequisites": [],
+   "flags": [],
+   "group": "GenEd Stream 5: Communities Seeking Transformation (CST)"
+  },
+  {
+   "id": "BUS101",
+   "code": "BUS101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "BCH101",
+   "code": "BCH101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "BTE101",
+   "code": "BTE101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "CHN101",
+   "code": "CHN101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "FRN101",
+   "code": "FRN101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "GEO101",
+   "code": "GEO101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "ENV101",
+   "code": "ENV101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "HUM111",
+   "code": "HUM111",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "HST407",
+   "code": "HST407",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "LAW101",
+   "code": "LAW101",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  },
+  {
+   "id": "LAW447",
+   "code": "LAW447",
+   "title": "(title not listed on the official pages checked)",
+   "credits": 3,
+   "category": "cod",
+   "topics": "No description or prerequisite is published on the official pages checked.",
+   "prerequisites": {
+    "official": {
+     "hard": [],
+     "soft": [],
+     "listed": false,
+     "source": "eee-program"
+    }
+   },
+   "corequisites": [],
+   "flags": [
+    {
+     "type": "unverified",
+     "text": "Named in the EEE programme page's list of suggested COD courses, but no title, description or prerequisite is published on the pages checked."
+    }
+   ],
+   "group": "Suggested on EEE page (title not listed)"
+  }
+ ],
+ "defaultPlan": {
+  "semesters": [
+   [
+    "MAT110",
+    "CSE110",
+    "ENG091"
+   ],
+   [
+    "PHY111",
+    "STA201",
+    "CSE230",
+    "ENG101"
+   ],
+   [
+    "ENG102",
+    "BNG103",
+    "HUM103",
+    "EMB101"
+   ],
+   [
+    "CSE111",
+    "MAT120",
+    "PHY112"
+   ],
+   [
+    "CSE220",
+    "MAT215",
+    "BUS102",
+    "CSE250"
+   ],
+   [
+    "CSE221",
+    "CSE251",
+    "MAT216",
+    "BUS201"
+   ],
+   [
+    "CSE260",
+    "CSE320",
+    "CSE321",
+    "CST301"
+   ],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "selected": [
+   "BUS102",
+   "BUS201",
+   "ENG110",
+   "CST301",
+   "CST306",
+   "CST310"
+  ]
+ }
+}
