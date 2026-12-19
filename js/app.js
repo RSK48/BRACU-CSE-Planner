@@ -381,6 +381,11 @@
     };
     rd.readAsText(file);
   }
+    async function clearSemesters() {
+    if (!Object.keys(pm).length) { toast('The semesters are already empty.'); return; }
+    const ok = await confirmDlg('Clear all semesters?', '<p>Every course goes back to the Course Tree. Your elective and COD picks stay. You can still press Undo afterwards.</p>', 'Clear');
+    if (ok) { ui.armed = null; commit({ semesters: state.semesters.map(() => []), selected: state.selected.slice() }, 'All semesters cleared.'); }
+  }
   async function resetPlan() {
     const ok = await confirmDlg('Reset planner?', '<p>Every course goes back to the starting plan (only CSE110 placed). You can still press Undo afterwards.</p>', 'Reset');
     if (ok) { ui.armed = null; commit(E.normalize(idx, db.defaultPlan, SEMS), 'Planner reset.'); }
