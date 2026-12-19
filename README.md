@@ -6,7 +6,7 @@
 
 **Plan every semester. Unlock courses by clearing prerequisites. Level up to graduation.**
 
-[![Live demo](https://img.shields.io/badge/%E2%96%B6%20PLAY-live%20demo-7DB2FF?style=for-the-badge&labelColor=13132B)](https://YOUR-USERNAME.github.io/bracu-cse-planner/)
+[![Live demo](https://img.shields.io/badge/%E2%96%B6%20PLAY-live%20demo-7DB2FF?style=for-the-badge&labelColor=13132B)](https://rsk48.github.io/bracu-cse-planner/)
 ![HTML](https://img.shields.io/badge/HTML-5-F2C25B?style=flat-square&labelColor=13132B)
 ![CSS](https://img.shields.io/badge/CSS-3-7DB2FF?style=flat-square&labelColor=13132B)
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-7BD6A0?style=flat-square&labelColor=13132B)
